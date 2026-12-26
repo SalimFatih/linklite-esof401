@@ -1,6 +1,6 @@
 # LinkLite – ESOF401 Final Assignment
 
-[![CI/CD](https://github.com/SalimFatih/Test1/actions/workflows/ci.yml/badge.svg)](https://github.com/SalimFatih/Test1/actions/workflows/ci.yml)
+[![CI/CD](https://github.com/SalimFatih/linklite-esof401/actions/workflows/ci.yml/badge.svg)](https://github.com/SalimFatih/linklite-esof401/actions/workflows/ci.yml)
 
 LinkLite is a small URL shortener written in Python (FastAPI + SQLite). The application is simple on purpose: the project shows how to **package, deploy and observe** it.
 
@@ -18,7 +18,7 @@ LinkLite is a small URL shortener written in Python (FastAPI + SQLite). The appl
 You need Docker with Compose (for example Docker Desktop), about 4 GB of free memory, and Python 3 for the traffic script.
 
 ```bash
-git clone https://github.com/SalimFatih/Test1.git linklite
+git clone https://github.com/SalimFatih/linklite-esof401.git linklite
 cd linklite
 cp .env.example .env          # then open .env and choose a Grafana password
 docker compose up -d --build
